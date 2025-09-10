@@ -23,7 +23,6 @@ train_generator = train_datagen.flow_from_directory(
         batch_size=batch_size,
         # Specify the classes explicitly
         classes = ['cats','dogs'],
-        # Since we use categorical_crossentropy loss, we need categorical labels
         class_mode='binary')
 
 import tensorflow as tf
